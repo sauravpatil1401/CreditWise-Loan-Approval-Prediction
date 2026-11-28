@@ -57,4 +57,3 @@ pip install pandas numpy matplotlib seaborn scikit-learn jupyter
 
 **Developed by:** Saurav Patil
 
-**Domain:** Machine Learning | Binary Classification
